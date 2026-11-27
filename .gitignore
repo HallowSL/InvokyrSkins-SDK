@@ -1,3 +1,4 @@
+# Unity
 /[Ll]ibrary/
 /[Tt]emp/
 /[Oo]bj/
@@ -5,13 +6,12 @@
 /[Bb]uilds/
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/
-/AssetBundles/
-.vs/
-.vscode/
-.idea/
+/[Mm]emoryCaptures/
 *.csproj
 *.sln
-*.user
-*.pidb
-*.booproj
-*.unityproj
+*.pidb.meta
+*.pdb.meta
+.vs/
+.vscode/
+/Assets/InvokyrSkinSDK/_Build/
+/Assets/InvokyrSkinSDK/_Build.meta
