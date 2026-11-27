@@ -1,0 +1,108 @@
+{
+ "note": "Invokyr has no per-character skin/cosmetic system. The only appearance options are the character (EPlayerCharacter) and the pyjama colour (SOClothConfig.ClothColor), applied by PlayerRigConfig.ChangeCloth(Material).",
+ "characters": [
+  {
+   "name": "Red",
+   "enumValue": 0,
+   "gender": "Female",
+   "worldRig": "Assets/000-Game/Entities/Player/WorldRigs/WR_Player.Female.Red.prefab",
+   "portraitMaterial": "M_Red_portrait",
+   "mirrorPortraitMaterial": "M_Red_portrait_mirror"
+  },
+  {
+   "name": "Specs",
+   "enumValue": 1,
+   "gender": "Female",
+   "worldRig": "Assets/000-Game/Entities/Player/WorldRigs/WR_Player.Female.Specs.prefab",
+   "portraitMaterial": "M_Specs_portrait",
+   "mirrorPortraitMaterial": "M_Specs_portrait_mirror"
+  },
+  {
+   "name": "Tank",
+   "enumValue": 2,
+   "gender": "Male",
+   "worldRig": "Assets/000-Game/Entities/Player/WorldRigs/WR_Player.Male.Tank.prefab",
+   "portraitMaterial": "M_Tank_portrait",
+   "mirrorPortraitMaterial": "M_Tank_portrait_mirror"
+  },
+  {
+   "name": "Ziggy",
+   "enumValue": 3,
+   "gender": "Male",
+   "worldRig": "Assets/000-Game/Entities/Player/WorldRigs/WR_Player.Male.Ziggy.prefab",
+   "portraitMaterial": "M_Ziggy_portrait",
+   "mirrorPortraitMaterial": "M_Ziggy_portrait_mirror"
+  },
+  {
+   "name": "Carl",
+   "enumValue": 4,
+   "gender": "Male",
+   "worldRig": "Assets/000-Game/Entities/Player/WorldRigs/WR_Player.Male.Carl.prefab",
+   "portraitMaterial": "M_Carl_portrait",
+   "mirrorPortraitMaterial": "M_Carl_portrait_mirror"
+  },
+  {
+   "name": "Bobby",
+   "enumValue": 5,
+   "gender": "Male",
+   "worldRig": "Assets/000-Game/Entities/Player/WorldRigs/WR_Player.Male.Bobby.prefab",
+   "portraitMaterial": "M_Bobby_portrait",
+   "mirrorPortraitMaterial": "M_Bobby_portrait_mirror"
+  },
+  {
+   "name": "Susan",
+   "enumValue": 6,
+   "gender": "Female",
+   "worldRig": "Assets/000-Game/Entities/Player/WorldRigs/WR_Player.Female.Susan.prefab",
+   "portraitMaterial": "M_Susan_portrait",
+   "mirrorPortraitMaterial": "M_Susan_portrait_mirror"
+  },
+  {
+   "name": "Lily",
+   "enumValue": 7,
+   "gender": "Female",
+   "worldRig": "Assets/000-Game/Entities/Player/WorldRigs/WR_Player.Female.Lily.prefab",
+   "portraitMaterial": "M_Lily_portrait",
+   "mirrorPortraitMaterial": "M_Lily_portrait_mirror"
+  }
+ ],
+ "clothColors": [
+  "PURPLE",
+  "DARKBLUE",
+  "BLUE",
+  "GREEN",
+  "YELLOW",
+  "RED",
+  "PINK",
+  "WHITE",
+  "GOLD"
+ ],
+ "clothMaterials": {
+  "Female": [
+   "M_PJ_Female_Clothing_PURPLE",
+   "M_PJ_Female_Clothing_DARKBLUE",
+   "M_PJ_Female_Clothing_BLUE",
+   "M_PJ_Female_Clothing_GREEN",
+   "M_PJ_Female_Clothing_YELLOW",
+   "M_PJ_Female_Clothing_RED",
+   "M_PJ_Female_Clothing_PINK",
+   "M_PJ_Female_Clothing_WHITE"
+  ],
+  "Male": [
+   "M_PJ_Male_Clothing_PURPLE",
+   "M_PJ_Male_Clothing_DARKBLUE",
+   "M_PJ_Male_Clothing_BLUE",
+   "M_PJ_Male_Clothing_GREEN",
+   "M_PJ_Male_Clothing_YELLOW",
+   "M_PJ_Male_Clothing_RED",
+   "M_PJ_Male_Clothing_PINK",
+   "M_PJ_Male_Clothing_WHITE",
+   "M_PJ_Male_Clothing_GOLD"
+  ]
+ },
+ "headGear": [
+  "GameMasterMask",
+  "XRayGoggles"
+ ],
+ "localRig": "LR_Player.Male (shared first-person arms for all eight characters)"
+}

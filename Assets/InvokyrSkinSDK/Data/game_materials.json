@@ -1,0 +1,2822 @@
+{
+ "materials": {
+  "M_Red_Hair": {
+   "shader": "Shader Graphs/SG_CharacterHair",
+   "textures": [
+    "_Albedo",
+    "_NAOS",
+    "_Texture2DAsset_a2dd25966ab1439e8b65d692244fe91e_Out_0_Texture2D"
+   ],
+   "floats": {
+    "_Aging": 0.0,
+    "_AlphaBoost": 0.0,
+    "_AlphaBoostDither": 0.5,
+    "_AlphaClip": 1.0,
+    "_AlphaToMask": 1.0,
+    "_AnisoOffset": 0.0,
+    "_AoAdd": 0.28999999165534973,
+    "_Blend": 0.0,
+    "_BlendModePreserveSpecular": 0.0,
+    "_BumpScale": 1.0,
+    "_COCOON_AlphaClip": 0.9819999933242798,
+    "_COLOR_ForceClipTextureAlpha": 1.0,
+    "_CastShadows": 1.0,
+    "_ClearCoat": 0.25200000405311584,
+    "_ClearCoatMask": 0.0,
+    "_ClearCoatSmoothness": 0.0,
+    "_Clip": 0.10000000149011612,
+    "_Cull": 0.0,
+    "_Cutoff": 0.0010000000474974513,
+    "_DetailAlbedoMapScale": 1.0,
+    "_DetailNormalMapScale": 1.0,
+    "_DstBlend": 0.0,
+    "_DstBlendAlpha": 0.0,
+    "_EmissionIntensity": 0.0,
+    "_EnvironmentReflections": 1.0,
+    "_Fresenl": 0.10000000149011612,
+    "_Fresnel": 0.5699999928474426,
+    "_GlossMapScale": 1.0,
+    "_Glossiness": 0.9369999766349792,
+    "_GlossyReflections": 1.0,
+    "_Intensity": 0.47099998593330383,
+    "_Metallic": 0.041999999433755875,
+    "_Mode": 2.0,
+    "_OcclusionStrength": 1.0,
+    "_Opacity": 1.0,
+    "_Parallax": 0.019999999552965164,
+    "_QueueControl": 0.0,
+    "_QueueOffset": 0.0,
+    "_Random": 0.0,
+    "_ReceiveShadows": 1.0,
+    "_Reflection": 0.09600000083446503,
+    "_ShrinkId": -1.0,
+    "_Size": 40.0,
+    "_SmooEdge1_1": 1.0,
+    "_SmooEdge1_2": 0.75,
+    "_SmooEdge2_1": 0.75,
+    "_SmooEdge2_2": 0.0,
+    "_Smoothness": 0.4399999976158142,
+    "_SmoothnessTextureChannel": 0.0,
+    "_SpecularHighlights": 1.0,
+    "_SrcBlend": 1.0,
+    "_SrcBlendAlpha": 1.0,
+    "_Surface": 0.0,
+    "_SwitchTex": 1.0,
+    "_TexLerp": 0.0,
+    "_UVSec": 0.0,
+    "_UseAoMap": 0.0,
+    "_UseColorMap": 1.0,
+    "_UseEmissiveMap": 0.0,
+    "_UseMetallicMap": 0.0,
+    "_UseNormalMap": 0.0,
+    "_UseRoughnessMap": 0.0,
+    "_WIND_IsWindEnabled": 0.0,
+    "_WIND_WindDensity": 0.0,
+    "_WIND_WindStrength": 0.0,
+    "_WorkflowMode": 0.0,
+    "_ZTest": 4.0,
+    "_ZWrite": 1.0,
+    "_ZWriteControl": 0.0,
+    "_anisotropy": 0.3700000047683716,
+    "_aoEdge1": 0.5,
+    "_aoEdge2": 0.0,
+    "_isTransparent": 0.0,
+    "_limit0": -2.0,
+    "_limit1": 1.5,
+    "_movementDivider": 1.0,
+    "_noMovement": 1.0,
+    "_normalPower": 1.0,
+    "_previewLightPos": 0.0,
+    "_previewLightRotation": 0.0,
+    "_useObjectYNotUvY": 1.0,
+    "_useProximityDither": 1.0,
+    "_verletMovementDivider": 1.0,
+    "_windDivider": 200.0,
+    "_windSpeed": 0.10000000149011612,
+    "_windTilling": 3.0
+   },
+   "colors": {
+    "_AlbedoColor": [
+     1.0,
+     0.1015625,
+     0.1015625,
+     0.0
+    ],
+    "_BaseColor": [
+     0.4433962106704712,
+     0.4433962106704712,
+     0.4433962106704712,
+     1.0
+    ],
+    "_Color": [
+     0.4433961808681488,
+     0.4433961808681488,
+     0.4433961808681488,
+     1.0
+    ],
+    "_ColorMask": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_DamageTint": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_EmissionColor": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "_Main_Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_NoiseTiling": [
+     0.15000000596046448,
+     1.5,
+     0.0,
+     0.0
+    ],
+    "_Offset": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_SpecColor": [
+     0.19999995827674866,
+     0.19999995827674866,
+     0.19999995827674866,
+     1.0
+    ],
+    "_Tilling": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_UvOffset": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_UvTiling": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_WIND_WindMovement": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_lightRotation": [
+     90.0,
+     90.0,
+     0.0,
+     0.0
+    ],
+    "_pos": [
+     -16.292179107666016,
+     0.9643180966377258,
+     -12.329668998718262,
+     0.0
+    ]
+   }
+  },
+  "M_Character_Glasses": {
+   "shader": "Shader Graphs/SG_VHS_Default (inferred)",
+   "textures": [
+    "_BaseMap",
+    "_BaseMapSec",
+    "_BevelDecalNormalCustomFunction_fa923d97a45a4d1a878a5429d355a1b1_innert_0_Texture2D",
+    "_BevelDecalNormalCustomFunction_fa923d97a45a4d1a878a5429d355a1b1_outt_11_Texture2D",
+    "_DamageFeedbackCustomFunction_530efcf311ad4cacb2808256c2f45db5_t_0_Texture2D",
+    "_MaskMap",
+    "_MaskRGB",
+    "_SBMoss_598354a45f1d46fb946038e690218000_DirtNormal_1585302799_Texture2D",
+    "_SBMoss_598354a45f1d46fb946038e690218000_Dirt_283609175_Texture2D",
+    "_SBMoss_598354a45f1d46fb946038e690218000_MossNormal_463482119_Texture2D",
+    "_SBMoss_598354a45f1d46fb946038e690218000_Moss_3375582493_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_ALB1_2286140929_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_ALB2_1030685575_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_Normal1_1742686670_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_Normal2_2253244549_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_ALB1_2286140929_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_ALB2_1030685575_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_Normal1_1742686670_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_Normal2_2253244549_Texture2D",
+    "_SampleTexture2D_b1a17a81c2fe4c02848820b57d10496f_Texture_1_Texture2D",
+    "_Smoothness",
+    "_Smoothness_1",
+    "_Texture2DAsset_d4284fa41ea344a0bf7ecaa71d6cb754_Out_0_Texture2D",
+    "_Triplanar_8cde0d5c14414129a6854dc4c7d89248_Texture_1_Texture2D"
+   ],
+   "floats": {
+    "_AO": 0.0,
+    "_AOIntensity": 0.0,
+    "_ASH_DistoPower": 0.20000000298023224,
+    "_ASH_SizeBottom": 0.30000001192092896,
+    "_ASH_SizeSidesAndTop": 0.699999988079071,
+    "_AddPrecomputedVelocity": 0.0,
+    "_AlphaClip": 1.0,
+    "_AlphaToMask": 1.0,
+    "_BEVELDECAL": 0.0,
+    "_Biome": 1.0,
+    "_BiomeAmount": 0.49399998784065247,
+    "_BiomeBlend": 0.05000000074505806,
+    "_BiomeDistance": 0.10000000149011612,
+    "_BiomeDistanceRange": 3.0,
+    "_BiomeDistanceRange_1": 1.0,
+    "_BiomeLevel": 3.0,
+    "_BiomeLevelRange": 3.0,
+    "_Blend": 0.0,
+    "_BlendModePreserveSpecular": 1.0,
+    "_BumpScale": 1.0,
+    "_COLOR_AlphaClip": 0.5,
+    "_COLOR_ForceClipTextureAlpha": 1.0,
+    "_COLOR_Opacity": 1.0,
+    "_COLOR_TexLerp": 0.0,
+    "_CastShadows": 1.0,
+    "_ClearCoatMask": 0.0,
+    "_ClearCoatSmoothness": 0.0,
+    "_Cull": 2.0,
+    "_Cutoff": 0.0010000000474974513,
+    "_DESERT_Amount": 0.9570000171661377,
+    "_DESERT_AmountSecondary": 0.46399998664855957,
+    "_DESERT_Contrast": 0.008999999612569809,
+    "_DESERT_DistoPower": 0.10000000149011612,
+    "_DESERT_Size": 0.25999999046325684,
+    "_DESERT_SizeBottom": 0.11999999731779099,
+    "_DESERT_SizeSidesAndTop": 0.25,
+    "_DF": 0.0,
+    "_DamageFeedback": 0.0,
+    "_DetailAlbedoMapScale": 1.0,
+    "_DetailNormalMapScale": 1.0,
+    "_DstBlend": 0.0,
+    "_DstBlendAlpha": 0.0,
+    "_EmissionIntensity": 0.0,
+    "_EnvironmentReflections": 1.0,
+    "_FOG_InnerFogNoise": 50.0,
+    "_FOG_InnerFogPower": 0.800000011920929,
+    "_FROST_FrostMiddleStrength": 1.5,
+    "_FROST_FrostStrength": 0.4000000059604645,
+    "_FakeClearCoat": 0.0,
+    "_FlipVc": 0.0,
+    "_Floating": 0.0,
+    "_FresnelDistance": 0.0,
+    "_FresnelIntensity": 1.0,
+    "_FresnelPower": 0.5,
+    "_FrostMiddleStrength": 0.10000000149011612,
+    "_FrostStrength": 4.0,
+    "_GlossMapScale": 1.0,
+    "_Glossiness": 0.9369999766349792,
+    "_GlossyReflections": 1.0,
+    "_ICE_Ice": 0.0,
+    "_ICE_IceDistorsionNoiseTilling": 2.0,
+    "_ICE_IceDistortionPower": 4.0,
+    "_ICE_IceIntensityXZ": 7.0,
+    "_ICE_IceRefractStrength": 0.10000000149011612,
+    "_ICE_IceRefractionXZIntensity": 0.05000000074505806,
+    "_ICE_IceRefractionXZTilling": 200.0,
+    "_ICE_IceTilling": 0.25,
+    "_INNER": 0.0,
+    "_ISCOCOON": 0.0,
+    "_ISHORSEMAN": 0.0,
+    "_IceDistorsionNoiseTilling": 7.5,
+    "_IceDistortionPower": 0.10000000149011612,
+    "_IceRefractStrength": 10.0,
+    "_IceRefractTilling": 0.6499999761581421,
+    "_IceTilling": 0.75,
+    "_Inner": 0.0,
+    "_InnerFogNoise": 3.0,
+    "_InnerFogPower": 0.0,
+    "_Interaction": 1.0,
+    "_InteractionCellDensity": 1.0,
+    "_InteractionFresnelPower": 0.25,
+    "_InteractionSpeed": 2.0,
+    "_IsAssetNexus": 0.0,
+    "_IsAssetNexus_1": 0.0,
+    "_Life": 1.0,
+    "_MASK_EmissionIntensity": 0.0,
+    "_MELT_Power": 0.5,
+    "_MELT_Speed": 0.019999999552965164,
+    "_MELT_Start": 0.009999999776482582,
+    "_MELT_Strength": 0.10000000149011612,
+    "_MOSS_MossAmount": 0.5,
+    "_MOSS_MossAmountSecondary": 0.4490000009536743,
+    "_MOSS_MossContrast": 0.4000000059604645,
+    "_MOSS_MossSize": 0.8100000023841858,
+    "_Melt": 0.0,
+    "_Metallic": 1.0,
+    "_NoiseSize": 3.0,
+    "_NormalStrenght": 1.0,
+    "_OcclusionStrength": 1.0,
+    "_Opacity": 1.0,
+    "_Parallax": 0.019999999552965164,
+    "_QueueControl": 0.0,
+    "_QueueOffset": 0.0,
+    "_RENDER_AO": 0.0,
+    "_RENDER_ClearCoatMargin": 0.20000000298023224,
+    "_RENDER_ClearCoatMax": 0.800000011920929,
+    "_RENDER_ClearCoatPos": 0.699999988079071,
+    "_RENDER_FAKECLEARCOAT": 0.0,
+    "_RENDER_IsAssetNexus": 0.0,
+    "_RENDER_NormalStrenght": 1.0,
+    "_RENDER_Reflection": 1.0,
+    "_RESTRICTED_FlipUV": 0.0,
+    "_Random": 0.0,
+    "_ReceiveShadows": 1.0,
+    "_Reflection": 0.0,
+    "_ReverseMetallic": 0.0,
+    "_ReverseNormal": 0.0,
+    "_ReverseRoughness": 0.0,
+    "_RoughnessAttenuation": 1.0,
+    "_SNOWBUILDUP_SnowAmount": 0.75,
+    "_SNOWBUILDUP_SnowDistance": 2.0,
+    "_SNOWBUILDUP_SnowDistanceRange": 0.6499999761581421,
+    "_SNOWBUILDUP_SnowLevel": 5.0,
+    "_ScaleFloating": 2.0,
+    "_ShrinkId": -1.0,
+    "_Smoothness": 0.4399999976158142,
+    "_SmoothnessTextureChannel": 0.0,
+    "_SnowAmount": 1.0,
+    "_SnowBlend": 0.39500001072883606,
+    "_SnowBlend_1": 0.4169999957084656,
+    "_SpecularHighlights": 1.0,
+    "_SpeedFloatingX": 2.0,
+    "_SpeedFloatingY": 1.75,
+    "_SrcBlend": 1.0,
+    "_SrcBlendAlpha": 1.0,
+    "_Surface": 0.0,
+    "_TRIPLANARMAT": 0.0,
+    "_TangentRotation": 0.0,
+    "_TexLerp": 0.0,
+    "_TillingMotif": 3.0,
+    "_USEALBEDOSEC": 0.0,
+    "_USEALPHA": 0.0,
+    "_USEBIOME": 0.0,
+    "_USEDAMAGEFEEDBACK": 0.0,
+    "_USEMASKMAP": 0.0,
+    "_USEMASKRGB": 0.0,
+    "_USESHRINK": 1.0,
+    "_UseBiome": 0.0,
+    "_UseDitheredBorder": 0.0,
+    "_UseInteractionVision": 0.0,
+    "_UseMaskMap": 0.0,
+    "_UseObjectPos": 0.0,
+    "_UseRoughToMetallic": 0.0,
+    "_Usefresnel": 0.0,
+    "_WorkflowMode": 1.0,
+    "_ZTest": 4.0,
+    "_ZWrite": 1.0,
+    "_ZWriteControl": 0.0,
+    "_addDitheredBorder": 0.0,
+    "_darkBotomInfluence": 0.0,
+    "_distorsionNoisePower": 4.0,
+    "_flipB": 0.0,
+    "_flipR": 0.0,
+    "_groundPosition": 0.0,
+    "_marginDitheredBorder": 0.0,
+    "_marginPow": 0.0,
+    "_pos": 0.0,
+    "_tillingDistorsionNoise": 2.0,
+    "_useY": 0.0
+   },
+   "colors": {
+    "_ASH_Color1": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_ASH_Color2": [
+     0.698113203048706,
+     0.698113203048706,
+     0.698113203048706,
+     1.0
+    ],
+    "_AlbedoColor": [
+     0.75,
+     0.46875,
+     0.1875,
+     0.0
+    ],
+    "_BaseColor": [
+     0.4433962106704712,
+     0.4433962106704712,
+     0.4433962106704712,
+     1.0
+    ],
+    "_BiomeDirection": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_COLOR_AlbedoColor": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_Color": [
+     0.4433961808681488,
+     0.4433961808681488,
+     0.4433961808681488,
+     1.0
+    ],
+    "_ColorMask": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_DESERT_Color1": [
+     1.0,
+     0.9993175268173218,
+     0.8632075786590576,
+     1.0
+    ],
+    "_DESERT_Color2": [
+     1.0,
+     0.9534591436386108,
+     0.8254716992378235,
+     1.0
+    ],
+    "_DamageTint": [
+     145.318603515625,
+     143.64109802246094,
+     21.249420166015625,
+     1.0
+    ],
+    "_EmissionColor": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "_FROST_InnerFrostPosition": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_FresnelColor": [
+     1.0,
+     0.2509803771972656,
+     0.0,
+     1.0
+    ],
+    "_GLOBAL_Offset": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_GLOBAL_Tilling": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_ICE_IceColor": [
+     0.0,
+     0.33508771657943726,
+     0.7490196824073792,
+     0.0
+    ],
+    "_IceColor": [
+     0.45483922958374023,
+     0.5775907039642334,
+     0.6901960968971252,
+     1.0
+    ],
+    "_InnerFrostPosition": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_InteractionColor": [
+     1.0,
+     0.5843137502670288,
+     0.0,
+     1.0
+    ],
+    "_InteractionDistances": [
+     5.0,
+     3.0,
+     0.10000000149011612,
+     0.0
+    ],
+    "_MASK_ColorMask": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_MASK_ColorMaskB": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_MASK_ColorMaskG": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_MASK_ColorMaskR": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_MASK_EmissionColor": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_MOSS_DirtColor": [
+     0.6980000138282776,
+     0.6980000138282776,
+     0.6980000138282776,
+     1.0
+    ],
+    "_MOSS_MossColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_Offset": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_RENDER_ClearCoatChannelToKeep": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_SnowDirection": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_SpecColor": [
+     0.19999995827674866,
+     0.19999995827674866,
+     0.19999995827674866,
+     1.0
+    ],
+    "_Tilling": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_Tilling_1": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_vertexColorToKeep": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "SG_VHS_Character": {
+   "shader": "Shader Graphs/SG_VHS_Character",
+   "textures": [
+    "_BaseMap",
+    "_BaseMapSec",
+    "_MaskMap",
+    "_NoiseTexture",
+    "_Smoothness",
+    "_SmoothnessSec"
+   ],
+   "floats": {
+    "_AlphaClip": 1.0,
+    "_AlphaToMask": 1.0,
+    "_Blend": 0.0,
+    "_BlendModePreserveSpecular": 1.0,
+    "_COCOON_AlphaClip": 0.5,
+    "_COLOR_ForceClipTextureAlpha": 1.0,
+    "_COLOR_IgnoreMaskMapAlpha": 0.0,
+    "_CastShadows": 1.0,
+    "_Cull": 2.0,
+    "_DstBlend": 0.0,
+    "_DstBlendAlpha": 0.0,
+    "_EmissionIntensity": 0.0,
+    "_Opacity": 1.0,
+    "_QueueControl": -1.0,
+    "_QueueOffset": 0.0,
+    "_ReceiveShadows": 1.0,
+    "_Reflection": 0.0,
+    "_SrcBlend": 1.0,
+    "_SrcBlendAlpha": 1.0,
+    "_Surface": 0.0,
+    "_TexLerp": 0.0,
+    "_WIND_IsWindEnabled": 0.0,
+    "_WIND_WindDensity": 0.0,
+    "_WIND_WindStrength": 0.0,
+    "_WorkflowMode": 1.0,
+    "_ZTest": 4.0,
+    "_ZWrite": 1.0,
+    "_ZWriteControl": 0.0
+   },
+   "colors": {
+    "_AlbedoColor": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_ColorMask": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_EmissionColor": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_NoiseTiling": [
+     0.15000000596046448,
+     1.5,
+     0.0,
+     0.0
+    ],
+    "_Offset": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_Tilling": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_WIND_WindMovement": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "M_Red_Skin": {
+   "shader": "Shader Graphs/SG_VHS_Skin",
+   "textures": [
+    "_BaseColor",
+    "_NAOS"
+   ],
+   "floats": {
+    "_AO": 0.0,
+    "_AOtweak": 0.0,
+    "_AOtweak_1": 1.0,
+    "_Aging": 0.0,
+    "_AlphaClip": 0.0,
+    "_AlphaToMask": 0.0,
+    "_AoInSSS": 0.0,
+    "_Blend": 0.0,
+    "_BlendModePreserveSpecular": 1.0,
+    "_BumpScale": 1.0,
+    "_COLOR_AlphaClip": 0.5,
+    "_COLOR_ForceClipTextureAlpha": 1.0,
+    "_CastShadows": 1.0,
+    "_ClearCoat": 0.15000000596046448,
+    "_ClearCoatMask": 0.0,
+    "_ClearCoatSmoothness": 0.0,
+    "_Cull": 2.0,
+    "_Cutoff": 0.5,
+    "_DetailAlbedoMapScale": 1.0,
+    "_DetailNormalMapScale": 1.0,
+    "_DstBlend": 0.0,
+    "_DstBlendAlpha": 0.0,
+    "_EmissionIntensity": 0.699999988079071,
+    "_EnvironmentReflections": 1.0,
+    "_FOG_InnerFogNoise": 10.0,
+    "_FOG_InnerFogPower": 2.0,
+    "_FROST_FrostMiddleStrength": 1.0,
+    "_FROST_FrostStrength": 1.5,
+    "_Float": 0.0,
+    "_Float_1": 0.019999999552965164,
+    "_GlossMapScale": 0.20000000298023224,
+    "_Glossiness": 0.5,
+    "_GlossyReflections": 1.0,
+    "_ICE_Ice": 0.0,
+    "_ICE_IceDistorsionNoiseTilling": 10.0,
+    "_ICE_IceDistortionPower": 10.0,
+    "_ICE_IceRefractStrength": 0.0,
+    "_ICE_IceTilling": 0.20000000298023224,
+    "_Intensity": 0.0,
+    "_IsAssetNexus": 0.0,
+    "_IsAssetNexus_1": 0.0,
+    "_Metallic": 0.0,
+    "_Mode": 0.0,
+    "_NoiseSize": 10.0,
+    "_NormalStrenght": 0.0,
+    "_OcclusionStrength": 1.0,
+    "_Opacity": 1.0,
+    "_Parallax": 0.019999999552965164,
+    "_QueueControl": 0.0,
+    "_QueueOffset": 0.0,
+    "_Random": 0.0,
+    "_ReceiveShadows": 1.0,
+    "_Reflection": 0.7260000109672546,
+    "_SNOWBUILDUP_SnowAmount": 0.5,
+    "_SNOWBUILDUP_SnowDistance": 0.10000000149011612,
+    "_SNOWBUILDUP_SnowDistanceRange": 2.5,
+    "_SNOWBUILDUP_SnowLevel": 10.0,
+    "_SSSpower": 0.009999999776482582,
+    "_ShrinkId": -1.0,
+    "_Smoothness": 0.5,
+    "_SmoothnessTextureChannel": 0.0,
+    "_Smoothtweak": 0.0,
+    "_Smoothtweak_1": 2.0,
+    "_SnowBlend": 0.44999998807907104,
+    "_SpecularHighlights": 1.0,
+    "_SrcBlend": 1.0,
+    "_SrcBlendAlpha": 1.0,
+    "_Stweak": 1.0,
+    "_Stweak_1": 0.5899999737739563,
+    "_Surface": 0.0,
+    "_TexLerp": 0.0,
+    "_Ttweak_2": 0.0,
+    "_Ttweak_3": 1.0,
+    "_UVSec": 0.0,
+    "_UseAoMap": 0.0,
+    "_UseColorMap": 1.0,
+    "_UseEmissiveMap": 0.0,
+    "_UseMetallicMap": 1.0,
+    "_UseNormalMap": 1.0,
+    "_UseRoughnessMap": 1.0,
+    "_WorkflowMode": 1.0,
+    "_ZTest": 4.0,
+    "_ZWrite": 1.0,
+    "_ZWriteControl": 0.0,
+    "_normalInfluence": 1.0,
+    "_normalStrengh": 0.5,
+    "_smoothInSSS": 0.0,
+    "_sssTweak": 0.0010000000474974513,
+    "_sssTweak1": 0.10000000149011612
+   },
+   "colors": {
+    "_AlbedoColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_BaseColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_ColorMask": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_DamageTint": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_EmissionColor": [
+     0.037735819816589355,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "_FROST_InnerFrostPosition": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_ICE_IceColor": [
+     0.033264219760894775,
+     1.0523669719696045,
+     2.3506760597229004,
+     0.0
+    ],
+    "_Offset": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_SSSColor": [
+     1.0,
+     0.03141361102461815,
+     0.0,
+     1.0
+    ],
+    "_SnowDirection": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_SpecColor": [
+     0.19999995827674866,
+     0.19999995827674866,
+     0.19999995827674866,
+     1.0
+    ],
+    "_Tilling": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_UvOffset": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_UvTiling": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "M_PJ_Male_Clothing_RED": {
+   "shader": "Shader Graphs/SG_VHS_Default (inferred)",
+   "textures": [
+    "_BaseMap",
+    "_BaseMapSec",
+    "_BevelDecalNormalCustomFunction_fa923d97a45a4d1a878a5429d355a1b1_innert_0_Texture2D",
+    "_BevelDecalNormalCustomFunction_fa923d97a45a4d1a878a5429d355a1b1_outt_11_Texture2D",
+    "_DamageFeedbackCustomFunction_530efcf311ad4cacb2808256c2f45db5_t_0_Texture2D",
+    "_MaskMap",
+    "_MaskRGB",
+    "_SBMoss_598354a45f1d46fb946038e690218000_DirtNormal_1585302799_Texture2D",
+    "_SBMoss_598354a45f1d46fb946038e690218000_Dirt_283609175_Texture2D",
+    "_SBMoss_598354a45f1d46fb946038e690218000_MossNormal_463482119_Texture2D",
+    "_SBMoss_598354a45f1d46fb946038e690218000_Moss_3375582493_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_ALB1_2286140929_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_ALB2_1030685575_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_Normal1_1742686670_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_Normal2_2253244549_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_ALB1_2286140929_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_ALB2_1030685575_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_Normal1_1742686670_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_Normal2_2253244549_Texture2D",
+    "_SampleTexture2D_b1a17a81c2fe4c02848820b57d10496f_Texture_1_Texture2D",
+    "_Smoothness",
+    "_Smoothness_1",
+    "_Texture2DAsset_d4284fa41ea344a0bf7ecaa71d6cb754_Out_0_Texture2D",
+    "_Triplanar_8cde0d5c14414129a6854dc4c7d89248_Texture_1_Texture2D"
+   ],
+   "floats": {
+    "_AO": 0.0,
+    "_AOIntensity": 0.0,
+    "_ASH_DistoPower": 0.20000000298023224,
+    "_ASH_SizeBottom": 0.30000001192092896,
+    "_ASH_SizeSidesAndTop": 0.699999988079071,
+    "_AddPrecomputedVelocity": 0.0,
+    "_AlphaClip": 1.0,
+    "_AlphaToMask": 1.0,
+    "_BEVELDECAL": 0.0,
+    "_Biome": 1.0,
+    "_BiomeAmount": 0.49399998784065247,
+    "_BiomeBlend": 0.05000000074505806,
+    "_BiomeDistance": 0.10000000149011612,
+    "_BiomeDistanceRange": 3.0,
+    "_BiomeDistanceRange_1": 1.0,
+    "_BiomeLevel": 3.0,
+    "_BiomeLevelRange": 3.0,
+    "_Blend": 0.0,
+    "_BlendModePreserveSpecular": 1.0,
+    "_BumpScale": 1.0,
+    "_COLOR_AlphaClip": 0.5,
+    "_COLOR_ForceClipTextureAlpha": 1.0,
+    "_COLOR_Opacity": 1.0,
+    "_COLOR_TexLerp": 0.0,
+    "_CastShadows": 1.0,
+    "_ClearCoatMask": 0.0,
+    "_ClearCoatSmoothness": 0.0,
+    "_Cull": 2.0,
+    "_Cutoff": 0.5,
+    "_DESERT_Amount": 0.9570000171661377,
+    "_DESERT_AmountSecondary": 0.46399998664855957,
+    "_DESERT_Contrast": 0.008999999612569809,
+    "_DESERT_DistoPower": 0.10000000149011612,
+    "_DESERT_Size": 0.25999999046325684,
+    "_DESERT_SizeBottom": 0.11999999731779099,
+    "_DESERT_SizeSidesAndTop": 0.25,
+    "_DF": 0.0,
+    "_DamageFeedback": 0.0,
+    "_DetailAlbedoMapScale": 1.0,
+    "_DetailNormalMapScale": 1.0,
+    "_DstBlend": 0.0,
+    "_DstBlendAlpha": 0.0,
+    "_EmissionIntensity": 0.0,
+    "_EnvironmentReflections": 1.0,
+    "_FOG_InnerFogNoise": 50.0,
+    "_FOG_InnerFogPower": 0.800000011920929,
+    "_FROST_FrostMiddleStrength": 1.5,
+    "_FROST_FrostStrength": 0.4000000059604645,
+    "_FakeClearCoat": 0.0,
+    "_FlipVc": 0.0,
+    "_Floating": 0.0,
+    "_FresnelDistance": 0.0,
+    "_FresnelIntensity": 1.0,
+    "_FresnelPower": 0.5,
+    "_FrostMiddleStrength": 0.10000000149011612,
+    "_FrostStrength": 4.0,
+    "_GlossMapScale": 0.20000000298023224,
+    "_Glossiness": 0.5,
+    "_GlossyReflections": 1.0,
+    "_ICE_Ice": 0.0,
+    "_ICE_IceDistorsionNoiseTilling": 2.0,
+    "_ICE_IceDistortionPower": 4.0,
+    "_ICE_IceIntensityXZ": 7.0,
+    "_ICE_IceRefractStrength": 0.10000000149011612,
+    "_ICE_IceRefractionXZIntensity": 0.05000000074505806,
+    "_ICE_IceRefractionXZTilling": 200.0,
+    "_ICE_IceTilling": 0.25,
+    "_INNER": 0.0,
+    "_ISCOCOON": 0.0,
+    "_ISHORSEMAN": 0.0,
+    "_IceDistorsionNoiseTilling": 7.5,
+    "_IceDistortionPower": 0.10000000149011612,
+    "_IceRefractStrength": 10.0,
+    "_IceRefractTilling": 0.6499999761581421,
+    "_IceTilling": 0.75,
+    "_Inner": 0.0,
+    "_InnerFogNoise": 3.0,
+    "_InnerFogPower": 0.0,
+    "_Interaction": 1.0,
+    "_InteractionCellDensity": 1.0,
+    "_InteractionFresnelPower": 0.25,
+    "_InteractionSpeed": 2.0,
+    "_IsAssetNexus": 0.0,
+    "_IsAssetNexus_1": 1.0,
+    "_Life": 1.0,
+    "_MASK_EmissionIntensity": 0.0,
+    "_MELT_Power": 0.5,
+    "_MELT_Speed": 0.019999999552965164,
+    "_MELT_Start": 0.009999999776482582,
+    "_MELT_Strength": 0.10000000149011612,
+    "_MOSS_MossAmount": 0.5,
+    "_MOSS_MossAmountSecondary": 0.4490000009536743,
+    "_MOSS_MossContrast": 0.4000000059604645,
+    "_MOSS_MossSize": 0.8100000023841858,
+    "_Melt": 0.0,
+    "_Metallic": 0.0,
+    "_NoiseSize": 3.0,
+    "_NormalStrenght": 1.0,
+    "_OcclusionStrength": 1.0,
+    "_Opacity": 1.0,
+    "_Parallax": 0.019999999552965164,
+    "_QueueControl": 0.0,
+    "_QueueOffset": 0.0,
+    "_RENDER_AO": 0.0,
+    "_RENDER_ClearCoatMargin": 0.20000000298023224,
+    "_RENDER_ClearCoatMax": 0.800000011920929,
+    "_RENDER_ClearCoatPos": 0.699999988079071,
+    "_RENDER_FAKECLEARCOAT": 0.0,
+    "_RENDER_IsAssetNexus": 0.0,
+    "_RENDER_NormalStrenght": 1.0,
+    "_RENDER_Reflection": 1.0,
+    "_RESTRICTED_FlipUV": 0.0,
+    "_Random": 0.0,
+    "_ReceiveShadows": 1.0,
+    "_Reflection": 0.0,
+    "_ReverseMetallic": 0.0,
+    "_ReverseNormal": 0.0,
+    "_ReverseRoughness": 0.0,
+    "_RoughnessAttenuation": 0.0,
+    "_SNOWBUILDUP_SnowAmount": 0.75,
+    "_SNOWBUILDUP_SnowDistance": 2.0,
+    "_SNOWBUILDUP_SnowDistanceRange": 0.6499999761581421,
+    "_SNOWBUILDUP_SnowLevel": 5.0,
+    "_ScaleFloating": 2.0,
+    "_ShrinkId": -1.0,
+    "_Smoothness": 0.5,
+    "_SmoothnessTextureChannel": 0.0,
+    "_SnowAmount": 1.0,
+    "_SnowBlend": 0.39500001072883606,
+    "_SnowBlend_1": 0.4169999957084656,
+    "_SpecularHighlights": 1.0,
+    "_SpeedFloatingX": 2.0,
+    "_SpeedFloatingY": 1.75,
+    "_SrcBlend": 1.0,
+    "_SrcBlendAlpha": 1.0,
+    "_Surface": 0.0,
+    "_TRIPLANARMAT": 0.0,
+    "_TangentRotation": 0.0,
+    "_TexLerp": 0.0,
+    "_TillingMotif": 3.0,
+    "_USEALBEDOSEC": 0.0,
+    "_USEALPHA": 0.0,
+    "_USEBIOME": 0.0,
+    "_USEDAMAGEFEEDBACK": 0.0,
+    "_USEMASKMAP": 0.0,
+    "_USEMASKRGB": 0.0,
+    "_USESHRINK": 1.0,
+    "_UseBiome": 0.0,
+    "_UseDitheredBorder": 0.0,
+    "_UseInteractionVision": 0.0,
+    "_UseMaskMap": 0.0,
+    "_UseObjectPos": 0.0,
+    "_UseRoughToMetallic": 0.0,
+    "_Usefresnel": 0.0,
+    "_WorkflowMode": 1.0,
+    "_ZTest": 4.0,
+    "_ZWrite": 1.0,
+    "_ZWriteControl": 0.0,
+    "_addDitheredBorder": 0.0,
+    "_darkBotomInfluence": 0.0,
+    "_distorsionNoisePower": 4.0,
+    "_flipB": 0.0,
+    "_flipR": 0.0,
+    "_groundPosition": 0.0,
+    "_marginDitheredBorder": 0.0,
+    "_marginPow": 0.0,
+    "_pos": 0.0,
+    "_tillingDistorsionNoise": 2.0,
+    "_useY": 0.0
+   },
+   "colors": {
+    "_ASH_Color1": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_ASH_Color2": [
+     0.698113203048706,
+     0.698113203048706,
+     0.698113203048706,
+     1.0
+    ],
+    "_AlbedoColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_BaseColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_BiomeDirection": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_COLOR_AlbedoColor": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_ColorMask": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_DESERT_Color1": [
+     1.0,
+     0.9993175268173218,
+     0.8632075786590576,
+     1.0
+    ],
+    "_DESERT_Color2": [
+     1.0,
+     0.9534591436386108,
+     0.8254716992378235,
+     1.0
+    ],
+    "_DamageTint": [
+     145.318603515625,
+     143.64109802246094,
+     21.249420166015625,
+     1.0
+    ],
+    "_EmissionColor": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "_FROST_InnerFrostPosition": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_FresnelColor": [
+     1.0,
+     0.2509803771972656,
+     0.0,
+     1.0
+    ],
+    "_GLOBAL_Offset": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_GLOBAL_Tilling": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_ICE_IceColor": [
+     0.0,
+     0.33508771657943726,
+     0.7490196824073792,
+     0.0
+    ],
+    "_IceColor": [
+     0.45483922958374023,
+     0.5775907039642334,
+     0.6901960968971252,
+     1.0
+    ],
+    "_InnerFrostPosition": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_InteractionColor": [
+     1.0,
+     0.5843137502670288,
+     0.0,
+     1.0
+    ],
+    "_InteractionDistances": [
+     5.0,
+     3.0,
+     0.10000000149011612,
+     0.0
+    ],
+    "_MASK_ColorMask": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_MASK_ColorMaskB": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_MASK_ColorMaskG": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_MASK_ColorMaskR": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_MASK_EmissionColor": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_MOSS_DirtColor": [
+     0.6980000138282776,
+     0.6980000138282776,
+     0.6980000138282776,
+     1.0
+    ],
+    "_MOSS_MossColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_Offset": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_RENDER_ClearCoatChannelToKeep": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_SnowDirection": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_SpecColor": [
+     0.19999995827674866,
+     0.19999995827674866,
+     0.19999995827674866,
+     1.0
+    ],
+    "_Tilling": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_Tilling_1": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_vertexColorToKeep": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "M_Idol_Eyes": {
+   "shader": "Shader Graphs/SG_VHS_Default (inferred)",
+   "textures": [
+    "_BaseMap",
+    "_BaseMapSec",
+    "_BevelDecalNormalCustomFunction_fa923d97a45a4d1a878a5429d355a1b1_innert_0_Texture2D",
+    "_BevelDecalNormalCustomFunction_fa923d97a45a4d1a878a5429d355a1b1_outt_11_Texture2D",
+    "_DamageFeedbackCustomFunction_530efcf311ad4cacb2808256c2f45db5_t_0_Texture2D",
+    "_MaskMap",
+    "_MaskRGB",
+    "_SBMoss_598354a45f1d46fb946038e690218000_DirtNormal_1585302799_Texture2D",
+    "_SBMoss_598354a45f1d46fb946038e690218000_Dirt_283609175_Texture2D",
+    "_SBMoss_598354a45f1d46fb946038e690218000_MossNormal_463482119_Texture2D",
+    "_SBMoss_598354a45f1d46fb946038e690218000_Moss_3375582493_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_ALB1_2286140929_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_ALB2_1030685575_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_Normal1_1742686670_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_Normal2_2253244549_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_ALB1_2286140929_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_ALB2_1030685575_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_Normal1_1742686670_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_Normal2_2253244549_Texture2D",
+    "_SampleTexture2D_b1a17a81c2fe4c02848820b57d10496f_Texture_1_Texture2D",
+    "_Smoothness",
+    "_Smoothness_1",
+    "_Texture2DAsset_d4284fa41ea344a0bf7ecaa71d6cb754_Out_0_Texture2D",
+    "_Triplanar_8cde0d5c14414129a6854dc4c7d89248_Texture_1_Texture2D"
+   ],
+   "floats": {
+    "_AO": 0.0,
+    "_AOIntensity": 0.0,
+    "_ASH_DistoPower": 0.20000000298023224,
+    "_ASH_SizeBottom": 0.30000001192092896,
+    "_ASH_SizeSidesAndTop": 0.699999988079071,
+    "_AddPrecomputedVelocity": 0.0,
+    "_AlphaClip": 1.0,
+    "_AlphaToMask": 1.0,
+    "_BEVELDECAL": 0.0,
+    "_Biome": 1.0,
+    "_BiomeAmount": 0.49399998784065247,
+    "_BiomeBlend": 0.05000000074505806,
+    "_BiomeDistance": 0.10000000149011612,
+    "_BiomeDistanceRange": 3.0,
+    "_BiomeDistanceRange_1": 1.0,
+    "_BiomeLevel": 3.0,
+    "_BiomeLevelRange": 3.0,
+    "_Blend": 0.0,
+    "_BlendModePreserveSpecular": 1.0,
+    "_BumpScale": 1.0,
+    "_COLOR_AlphaClip": 0.5,
+    "_COLOR_ForceClipTextureAlpha": 1.0,
+    "_COLOR_Opacity": 1.0,
+    "_COLOR_TexLerp": 0.0,
+    "_CastShadows": 1.0,
+    "_ClearCoatMask": 0.0,
+    "_ClearCoatSmoothness": 0.0,
+    "_Cull": 2.0,
+    "_Cutoff": 0.5,
+    "_DESERT_Amount": 0.9570000171661377,
+    "_DESERT_AmountSecondary": 0.46399998664855957,
+    "_DESERT_Contrast": 0.008999999612569809,
+    "_DESERT_DistoPower": 0.10000000149011612,
+    "_DESERT_Size": 0.25999999046325684,
+    "_DESERT_SizeBottom": 0.11999999731779099,
+    "_DESERT_SizeSidesAndTop": 0.25,
+    "_DF": 0.0,
+    "_DamageFeedback": 0.0,
+    "_DetailAlbedoMapScale": 1.0,
+    "_DetailNormalMapScale": 1.0,
+    "_DstBlend": 0.0,
+    "_DstBlendAlpha": 0.0,
+    "_EmissionIntensity": 0.0,
+    "_EnvironmentReflections": 1.0,
+    "_FOG_InnerFogNoise": 50.0,
+    "_FOG_InnerFogPower": 0.800000011920929,
+    "_FROST_FrostMiddleStrength": 1.5,
+    "_FROST_FrostStrength": 0.4000000059604645,
+    "_FakeClearCoat": 0.0,
+    "_FlipVc": 0.0,
+    "_Floating": 0.0,
+    "_FresnelDistance": 0.0,
+    "_FresnelIntensity": 1.0,
+    "_FresnelPower": 0.5,
+    "_FrostMiddleStrength": 0.10000000149011612,
+    "_FrostStrength": 4.0,
+    "_GlossMapScale": 0.0,
+    "_Glossiness": 0.0,
+    "_GlossyReflections": 0.0,
+    "_ICE_Ice": 0.0,
+    "_ICE_IceDistorsionNoiseTilling": 2.0,
+    "_ICE_IceDistortionPower": 4.0,
+    "_ICE_IceIntensityXZ": 7.0,
+    "_ICE_IceRefractStrength": 0.10000000149011612,
+    "_ICE_IceRefractionXZIntensity": 0.05000000074505806,
+    "_ICE_IceRefractionXZTilling": 200.0,
+    "_ICE_IceTilling": 0.25,
+    "_INNER": 0.0,
+    "_ISCOCOON": 0.0,
+    "_ISHORSEMAN": 0.0,
+    "_IceDistorsionNoiseTilling": 7.5,
+    "_IceDistortionPower": 0.10000000149011612,
+    "_IceRefractStrength": 10.0,
+    "_IceRefractTilling": 0.6499999761581421,
+    "_IceTilling": 0.75,
+    "_Inner": 0.0,
+    "_InnerFogNoise": 3.0,
+    "_InnerFogPower": 0.0,
+    "_Interaction": 1.0,
+    "_InteractionCellDensity": 1.0,
+    "_InteractionFresnelPower": 0.25,
+    "_InteractionSpeed": 2.0,
+    "_IsAssetNexus": 0.0,
+    "_IsAssetNexus_1": 0.0,
+    "_Life": 1.0,
+    "_MASK_EmissionIntensity": 0.0,
+    "_MELT_Power": 0.5,
+    "_MELT_Speed": 0.019999999552965164,
+    "_MELT_Start": 0.009999999776482582,
+    "_MELT_Strength": 0.10000000149011612,
+    "_MOSS_MossAmount": 0.5,
+    "_MOSS_MossAmountSecondary": 0.4490000009536743,
+    "_MOSS_MossContrast": 0.4000000059604645,
+    "_MOSS_MossSize": 0.8100000023841858,
+    "_Melt": 0.0,
+    "_Metallic": 1.0,
+    "_NoiseSize": 3.0,
+    "_NormalStrenght": 1.1699999570846558,
+    "_OcclusionStrength": 1.0,
+    "_Opacity": 1.0,
+    "_Parallax": 0.004999999888241291,
+    "_QueueControl": 0.0,
+    "_QueueOffset": 0.0,
+    "_RENDER_AO": 0.0,
+    "_RENDER_ClearCoatMargin": 0.20000000298023224,
+    "_RENDER_ClearCoatMax": 0.800000011920929,
+    "_RENDER_ClearCoatPos": 0.699999988079071,
+    "_RENDER_FAKECLEARCOAT": 0.0,
+    "_RENDER_IsAssetNexus": 0.0,
+    "_RENDER_NormalStrenght": 1.0,
+    "_RENDER_Reflection": 1.0,
+    "_RESTRICTED_FlipUV": 0.0,
+    "_Random": 0.0,
+    "_ReceiveShadows": 1.0,
+    "_Reflection": 0.7260000109672546,
+    "_ReverseMetallic": 0.0,
+    "_ReverseNormal": 0.0,
+    "_ReverseRoughness": 0.0,
+    "_RoughnessAttenuation": 0.0,
+    "_SNOWBUILDUP_SnowAmount": 0.75,
+    "_SNOWBUILDUP_SnowDistance": 2.0,
+    "_SNOWBUILDUP_SnowDistanceRange": 0.6499999761581421,
+    "_SNOWBUILDUP_SnowLevel": 5.0,
+    "_ScaleFloating": 0.0,
+    "_ShrinkId": -1.0,
+    "_Smoothness": 0.5,
+    "_SmoothnessTextureChannel": 0.0,
+    "_SnowAmount": 1.0,
+    "_SnowBlend": 0.39500001072883606,
+    "_SnowBlend_1": 0.4169999957084656,
+    "_SpecularHighlights": 1.0,
+    "_SpeedFloatingX": 0.0,
+    "_SpeedFloatingY": 0.0,
+    "_SrcBlend": 1.0,
+    "_SrcBlendAlpha": 1.0,
+    "_Surface": 0.0,
+    "_TRIPLANARMAT": 0.0,
+    "_TangentRotation": 0.0,
+    "_TexLerp": 0.0,
+    "_TillingMotif": 3.0,
+    "_USEALBEDOSEC": 0.0,
+    "_USEALPHA": 0.0,
+    "_USEBIOME": 0.0,
+    "_USEDAMAGEFEEDBACK": 1.0,
+    "_USEMASKMAP": 1.0,
+    "_USEMASKRGB": 0.0,
+    "_USESHRINK": 1.0,
+    "_UseBiome": 0.0,
+    "_UseDitheredBorder": 0.0,
+    "_UseInteractionVision": 0.0,
+    "_UseMaskMap": 0.0,
+    "_UseObjectPos": 0.0,
+    "_UseRoughToMetallic": 0.0,
+    "_Usefresnel": 0.0,
+    "_WorkflowMode": 1.0,
+    "_ZTest": 4.0,
+    "_ZWrite": 1.0,
+    "_ZWriteControl": 0.0,
+    "_addDitheredBorder": 0.0,
+    "_darkBotomInfluence": 0.0,
+    "_distorsionNoisePower": 4.0,
+    "_flipB": 0.0,
+    "_flipR": 0.0,
+    "_groundPosition": 0.0,
+    "_marginDitheredBorder": 0.0,
+    "_marginPow": 0.0,
+    "_pos": 0.0,
+    "_tillingDistorsionNoise": 2.0,
+    "_useY": 0.0
+   },
+   "colors": {
+    "_ASH_Color1": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_ASH_Color2": [
+     0.698113203048706,
+     0.698113203048706,
+     0.698113203048706,
+     1.0
+    ],
+    "_AlbedoColor": [
+     0.20567911863327026,
+     0.20567911863327026,
+     0.20567911863327026,
+     0.0
+    ],
+    "_BaseColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_BiomeDirection": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_COLOR_AlbedoColor": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_ColorMask": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_DESERT_Color1": [
+     1.0,
+     0.9993175268173218,
+     0.8632075786590576,
+     1.0
+    ],
+    "_DESERT_Color2": [
+     1.0,
+     0.9534591436386108,
+     0.8254716992378235,
+     1.0
+    ],
+    "_DamageTint": [
+     145.31858825683594,
+     143.64108276367188,
+     21.24941635131836,
+     1.0
+    ],
+    "_EmissionColor": [
+     1.0,
+     0.4878503978252411,
+     0.28927695751190186,
+     1.0
+    ],
+    "_FROST_InnerFrostPosition": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_FresnelColor": [
+     1.0,
+     0.2509803771972656,
+     0.0,
+     1.0
+    ],
+    "_GLOBAL_Offset": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_GLOBAL_Tilling": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_ICE_IceColor": [
+     0.0,
+     0.33508771657943726,
+     0.7490196824073792,
+     0.0
+    ],
+    "_IceColor": [
+     0.45483922958374023,
+     0.5775907039642334,
+     0.6901960968971252,
+     1.0
+    ],
+    "_InnerFrostPosition": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_InteractionColor": [
+     1.0,
+     0.5843137502670288,
+     0.0,
+     1.0
+    ],
+    "_InteractionDistances": [
+     5.0,
+     3.0,
+     0.10000000149011612,
+     0.0
+    ],
+    "_MASK_ColorMask": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_MASK_ColorMaskB": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_MASK_ColorMaskG": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_MASK_ColorMaskR": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_MASK_EmissionColor": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_MOSS_DirtColor": [
+     0.6980000138282776,
+     0.6980000138282776,
+     0.6980000138282776,
+     1.0
+    ],
+    "_MOSS_MossColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_Offset": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_RENDER_ClearCoatChannelToKeep": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_SnowDirection": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_SpecColor": [
+     0.19999995827674866,
+     0.19999995827674866,
+     0.19999995827674866,
+     1.0
+    ],
+    "_Tilling": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_Tilling_1": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_vertexColorToKeep": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "SG_ScannerObject": {
+   "shader": "Shader Graphs/SG_ScannerObject",
+   "textures": [],
+   "floats": {
+    "_QueueControl": -1.0,
+    "_QueueOffset": 0.0,
+    "_ScannerMode": 0.0
+   },
+   "colors": {
+    "_ColorNeedle": [
+     0.007999999448657036,
+     0.37599998712539673,
+     0.0559999905526638,
+     1.0
+    ],
+    "_ColorNeedleGold": [
+     2.2273290157318115,
+     1.6681510210037231,
+     0.4517695903778076,
+     1.0
+    ],
+    "_ColorNeedleTip": [
+     2.823262929916382,
+     3.3480000495910645,
+     1.2822840213775635,
+     1.0
+    ],
+    "_ColorNeedleTipGold": [
+     2.960803985595703,
+     3.6264760494232178,
+     0.9408311247825623,
+     1.0
+    ],
+    "_ColorNoNeedle": [
+     0.0,
+     1.4980390071868896,
+     0.14893020689487457,
+     1.0
+    ],
+    "_ColorNoNeedleGold": [
+     0.7490196228027344,
+     0.43529409170150757,
+     0.12941180169582367,
+     1.0
+    ],
+    "_pos": [
+     1.440000057220459,
+     0.0,
+     1.2799999713897705,
+     0.0
+    ]
+   }
+  },
+  "M_Eye_Dark": {
+   "shader": "Shader Graphs/SG_VHS_Default (inferred)",
+   "textures": [
+    "_BaseMap",
+    "_BaseMapSec",
+    "_BevelDecalNormalCustomFunction_fa923d97a45a4d1a878a5429d355a1b1_innert_0_Texture2D",
+    "_BevelDecalNormalCustomFunction_fa923d97a45a4d1a878a5429d355a1b1_outt_11_Texture2D",
+    "_DamageFeedbackCustomFunction_530efcf311ad4cacb2808256c2f45db5_t_0_Texture2D",
+    "_MaskMap",
+    "_MaskRGB",
+    "_SBMoss_598354a45f1d46fb946038e690218000_DirtNormal_1585302799_Texture2D",
+    "_SBMoss_598354a45f1d46fb946038e690218000_Dirt_283609175_Texture2D",
+    "_SBMoss_598354a45f1d46fb946038e690218000_MossNormal_463482119_Texture2D",
+    "_SBMoss_598354a45f1d46fb946038e690218000_Moss_3375582493_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_ALB1_2286140929_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_ALB2_1030685575_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_Normal1_1742686670_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_Normal2_2253244549_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_ALB1_2286140929_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_ALB2_1030685575_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_Normal1_1742686670_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_Normal2_2253244549_Texture2D",
+    "_SampleTexture2D_b1a17a81c2fe4c02848820b57d10496f_Texture_1_Texture2D",
+    "_Smoothness",
+    "_Smoothness_1",
+    "_Texture2DAsset_d4284fa41ea344a0bf7ecaa71d6cb754_Out_0_Texture2D",
+    "_Triplanar_8cde0d5c14414129a6854dc4c7d89248_Texture_1_Texture2D"
+   ],
+   "floats": {
+    "_AO": 1.0,
+    "_AOIntensity": 0.0,
+    "_ASH_DistoPower": 0.20000000298023224,
+    "_ASH_SizeBottom": 0.30000001192092896,
+    "_ASH_SizeSidesAndTop": 0.699999988079071,
+    "_AddPrecomputedVelocity": 0.0,
+    "_AlphaClip": 1.0,
+    "_AlphaToMask": 1.0,
+    "_BEVELDECAL": 0.0,
+    "_Biome": 1.0,
+    "_BiomeAmount": 0.49399998784065247,
+    "_BiomeBlend": 0.05000000074505806,
+    "_BiomeDistance": 0.10000000149011612,
+    "_BiomeDistanceRange": 3.0,
+    "_BiomeDistanceRange_1": 1.0,
+    "_BiomeLevel": 3.0,
+    "_BiomeLevelRange": 3.0,
+    "_Blend": 0.0,
+    "_BlendModePreserveSpecular": 1.0,
+    "_BumpScale": 1.0,
+    "_COLOR_AlphaClip": 0.5,
+    "_COLOR_ForceClipTextureAlpha": 1.0,
+    "_COLOR_Opacity": 1.0,
+    "_COLOR_TexLerp": 0.0,
+    "_CastShadows": 1.0,
+    "_ClearCoatMask": 0.0,
+    "_ClearCoatSmoothness": 0.0,
+    "_Cull": 2.0,
+    "_Cutoff": 0.5,
+    "_DESERT_Amount": 0.9570000171661377,
+    "_DESERT_AmountSecondary": 0.46399998664855957,
+    "_DESERT_Contrast": 0.008999999612569809,
+    "_DESERT_DistoPower": 0.10000000149011612,
+    "_DESERT_Size": 0.25999999046325684,
+    "_DESERT_SizeBottom": 0.11999999731779099,
+    "_DESERT_SizeSidesAndTop": 0.25,
+    "_DF": 0.0,
+    "_DamageFeedback": 0.0,
+    "_DetailAlbedoMapScale": 1.0,
+    "_DetailNormalMapScale": 1.0,
+    "_DstBlend": 0.0,
+    "_DstBlendAlpha": 0.0,
+    "_EmissionIntensity": 0.0,
+    "_EnvironmentReflections": 1.0,
+    "_FOG_InnerFogNoise": 50.0,
+    "_FOG_InnerFogPower": 0.800000011920929,
+    "_FROST_FrostMiddleStrength": 1.5,
+    "_FROST_FrostStrength": 0.4000000059604645,
+    "_FakeClearCoat": 0.0,
+    "_FlipVc": 0.0,
+    "_Floating": 0.0,
+    "_FresnelDistance": 0.0,
+    "_FresnelIntensity": 1.0,
+    "_FresnelPower": 0.5,
+    "_FrostMiddleStrength": 0.10000000149011612,
+    "_FrostStrength": 4.0,
+    "_GlossMapScale": 0.0,
+    "_Glossiness": 0.0,
+    "_GlossyReflections": 0.0,
+    "_ICE_Ice": 0.0,
+    "_ICE_IceDistorsionNoiseTilling": 2.0,
+    "_ICE_IceDistortionPower": 4.0,
+    "_ICE_IceIntensityXZ": 7.0,
+    "_ICE_IceRefractStrength": 0.10000000149011612,
+    "_ICE_IceRefractionXZIntensity": 0.05000000074505806,
+    "_ICE_IceRefractionXZTilling": 200.0,
+    "_ICE_IceTilling": 0.25,
+    "_INNER": 0.0,
+    "_ISCOCOON": 0.0,
+    "_ISHORSEMAN": 0.0,
+    "_IceDistorsionNoiseTilling": 7.5,
+    "_IceDistortionPower": 0.10000000149011612,
+    "_IceRefractStrength": 10.0,
+    "_IceRefractTilling": 0.6499999761581421,
+    "_IceTilling": 0.75,
+    "_Inner": 0.0,
+    "_InnerFogNoise": 3.0,
+    "_InnerFogPower": 0.0,
+    "_Interaction": 1.0,
+    "_InteractionCellDensity": 1.0,
+    "_InteractionFresnelPower": 0.25,
+    "_InteractionSpeed": 2.0,
+    "_IsAssetNexus": 0.0,
+    "_IsAssetNexus_1": 1.0,
+    "_Life": 1.0,
+    "_MASK_EmissionIntensity": 0.0,
+    "_MELT_Power": 0.5,
+    "_MELT_Speed": 0.019999999552965164,
+    "_MELT_Start": 0.009999999776482582,
+    "_MELT_Strength": 0.10000000149011612,
+    "_MOSS_MossAmount": 0.5,
+    "_MOSS_MossAmountSecondary": 0.4490000009536743,
+    "_MOSS_MossContrast": 0.4000000059604645,
+    "_MOSS_MossSize": 0.8100000023841858,
+    "_Melt": 0.0,
+    "_Metallic": 0.44999998807907104,
+    "_NoiseSize": 3.0,
+    "_NormalStrenght": 0.5,
+    "_OcclusionStrength": 1.0,
+    "_Opacity": 1.0,
+    "_Parallax": 0.004999999888241291,
+    "_QueueControl": 0.0,
+    "_QueueOffset": 0.0,
+    "_RENDER_AO": 0.0,
+    "_RENDER_ClearCoatMargin": 0.20000000298023224,
+    "_RENDER_ClearCoatMax": 0.800000011920929,
+    "_RENDER_ClearCoatPos": 0.699999988079071,
+    "_RENDER_FAKECLEARCOAT": 0.0,
+    "_RENDER_IsAssetNexus": 0.0,
+    "_RENDER_NormalStrenght": 1.0,
+    "_RENDER_Reflection": 1.0,
+    "_RESTRICTED_FlipUV": 0.0,
+    "_Random": 0.0,
+    "_ReceiveShadows": 1.0,
+    "_Reflection": 0.6000000238418579,
+    "_ReverseMetallic": 0.0,
+    "_ReverseNormal": 0.0,
+    "_ReverseRoughness": 0.0,
+    "_RoughnessAttenuation": 1.0,
+    "_SNOWBUILDUP_SnowAmount": 0.75,
+    "_SNOWBUILDUP_SnowDistance": 2.0,
+    "_SNOWBUILDUP_SnowDistanceRange": 0.6499999761581421,
+    "_SNOWBUILDUP_SnowLevel": 5.0,
+    "_ScaleFloating": 2.0,
+    "_ShrinkId": -1.0,
+    "_Smoothness": 0.5,
+    "_SmoothnessTextureChannel": 0.0,
+    "_SnowAmount": 1.0,
+    "_SnowBlend": 0.39500001072883606,
+    "_SnowBlend_1": 0.4169999957084656,
+    "_SpecularHighlights": 1.0,
+    "_SpeedFloatingX": 2.0,
+    "_SpeedFloatingY": 1.75,
+    "_SrcBlend": 1.0,
+    "_SrcBlendAlpha": 1.0,
+    "_Surface": 0.0,
+    "_TRIPLANARMAT": 0.0,
+    "_TangentRotation": 0.0,
+    "_TexLerp": 0.0,
+    "_TillingMotif": 3.0,
+    "_USEALBEDOSEC": 0.0,
+    "_USEALPHA": 0.0,
+    "_USEBIOME": 0.0,
+    "_USEDAMAGEFEEDBACK": 0.0,
+    "_USEMASKMAP": 1.0,
+    "_USEMASKRGB": 0.0,
+    "_USESHRINK": 1.0,
+    "_UseBiome": 0.0,
+    "_UseDitheredBorder": 0.0,
+    "_UseInteractionVision": 0.0,
+    "_UseMaskMap": 0.0,
+    "_UseObjectPos": 0.0,
+    "_UseRoughToMetallic": 0.0,
+    "_Usefresnel": 0.0,
+    "_WorkflowMode": 1.0,
+    "_ZTest": 4.0,
+    "_ZWrite": 1.0,
+    "_ZWriteControl": 0.0,
+    "_addDitheredBorder": 0.0,
+    "_darkBotomInfluence": 0.0,
+    "_distorsionNoisePower": 4.0,
+    "_flipB": 0.0,
+    "_flipR": 0.0,
+    "_groundPosition": 0.0,
+    "_marginDitheredBorder": 0.0,
+    "_marginPow": 0.0,
+    "_pos": 0.0,
+    "_tillingDistorsionNoise": 2.0,
+    "_useY": 0.0
+   },
+   "colors": {
+    "_ASH_Color1": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_ASH_Color2": [
+     0.698113203048706,
+     0.698113203048706,
+     0.698113203048706,
+     1.0
+    ],
+    "_AlbedoColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_BaseColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_BiomeDirection": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_COLOR_AlbedoColor": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_ColorMask": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "_DESERT_Color1": [
+     1.0,
+     0.9993175268173218,
+     0.8632075786590576,
+     1.0
+    ],
+    "_DESERT_Color2": [
+     1.0,
+     0.9534591436386108,
+     0.8254716992378235,
+     1.0
+    ],
+    "_DamageTint": [
+     145.318603515625,
+     143.64109802246094,
+     21.249420166015625,
+     1.0
+    ],
+    "_EmissionColor": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "_FROST_InnerFrostPosition": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_FresnelColor": [
+     1.0,
+     0.2509803771972656,
+     0.0,
+     1.0
+    ],
+    "_GLOBAL_Offset": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_GLOBAL_Tilling": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_ICE_IceColor": [
+     0.0,
+     0.33508771657943726,
+     0.7490196824073792,
+     0.0
+    ],
+    "_IceColor": [
+     0.45483922958374023,
+     0.5775907039642334,
+     0.6901960968971252,
+     1.0
+    ],
+    "_InnerFrostPosition": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_InteractionColor": [
+     1.0,
+     0.5843137502670288,
+     0.0,
+     1.0
+    ],
+    "_InteractionDistances": [
+     5.0,
+     3.0,
+     0.10000000149011612,
+     0.0
+    ],
+    "_MASK_ColorMask": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_MASK_ColorMaskB": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_MASK_ColorMaskG": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_MASK_ColorMaskR": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_MASK_EmissionColor": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_MOSS_DirtColor": [
+     0.6980000138282776,
+     0.6980000138282776,
+     0.6980000138282776,
+     1.0
+    ],
+    "_MOSS_MossColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_Offset": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_RENDER_ClearCoatChannelToKeep": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_SnowDirection": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_SpecColor": [
+     0.19999995827674866,
+     0.19999995827674866,
+     0.19999995827674866,
+     1.0
+    ],
+    "_Tilling": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_Tilling_1": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_vertexColorToKeep": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "SG_VHS_Skin": {
+   "shader": "Shader Graphs/SG_VHS_Skin",
+   "textures": [
+    "_BaseColor",
+    "_NAOS"
+   ],
+   "floats": {
+    "_AOtweak": 0.0,
+    "_AOtweak_1": 1.0,
+    "_AoInSSS": 0.0,
+    "_COLOR_AlphaClip": 0.5,
+    "_COLOR_ForceClipTextureAlpha": 1.0,
+    "_Opacity": 1.0,
+    "_QueueControl": -1.0,
+    "_QueueOffset": 0.0,
+    "_Random": 0.0,
+    "_SSSpower": 1.0,
+    "_ShrinkId": -1.0,
+    "_Smoothtweak": 0.0,
+    "_Smoothtweak_1": 1.0,
+    "_normalInfluence": 1.0,
+    "_normalStrengh": 1.0,
+    "_smoothInSSS": 1.0,
+    "_sssTweak": 0.0,
+    "_sssTweak1": 0.0
+   },
+   "colors": {
+    "_DamageTint": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_SSSColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "M_PJ_Female_Clothing_RED": {
+   "shader": "Shader Graphs/SG_VHS_Default (inferred)",
+   "textures": [
+    "_BaseMap",
+    "_BaseMapSec",
+    "_BevelDecalNormalCustomFunction_fa923d97a45a4d1a878a5429d355a1b1_innert_0_Texture2D",
+    "_BevelDecalNormalCustomFunction_fa923d97a45a4d1a878a5429d355a1b1_outt_11_Texture2D",
+    "_DamageFeedbackCustomFunction_530efcf311ad4cacb2808256c2f45db5_t_0_Texture2D",
+    "_MaskMap",
+    "_MaskRGB",
+    "_SBMoss_598354a45f1d46fb946038e690218000_DirtNormal_1585302799_Texture2D",
+    "_SBMoss_598354a45f1d46fb946038e690218000_Dirt_283609175_Texture2D",
+    "_SBMoss_598354a45f1d46fb946038e690218000_MossNormal_463482119_Texture2D",
+    "_SBMoss_598354a45f1d46fb946038e690218000_Moss_3375582493_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_ALB1_2286140929_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_ALB2_1030685575_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_Normal1_1742686670_Texture2D",
+    "_SBSampleBiomeSimple_5a03574a5f244bcfac650ed9c2192026_Normal2_2253244549_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_ALB1_2286140929_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_ALB2_1030685575_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_Normal1_1742686670_Texture2D",
+    "_SBSampleBiomeSimple_b0816b65138a46399da51b5316ba36ab_Normal2_2253244549_Texture2D",
+    "_SampleTexture2D_b1a17a81c2fe4c02848820b57d10496f_Texture_1_Texture2D",
+    "_Smoothness",
+    "_Smoothness_1",
+    "_Texture2DAsset_d4284fa41ea344a0bf7ecaa71d6cb754_Out_0_Texture2D",
+    "_Triplanar_8cde0d5c14414129a6854dc4c7d89248_Texture_1_Texture2D"
+   ],
+   "floats": {
+    "_AO": 0.0,
+    "_AOIntensity": 0.0,
+    "_ASH_DistoPower": 0.20000000298023224,
+    "_ASH_SizeBottom": 0.30000001192092896,
+    "_ASH_SizeSidesAndTop": 0.699999988079071,
+    "_AddPrecomputedVelocity": 0.0,
+    "_AlphaClip": 1.0,
+    "_AlphaToMask": 1.0,
+    "_BEVELDECAL": 0.0,
+    "_Biome": 1.0,
+    "_BiomeAmount": 0.49399998784065247,
+    "_BiomeBlend": 0.05000000074505806,
+    "_BiomeDistance": 0.10000000149011612,
+    "_BiomeDistanceRange": 3.0,
+    "_BiomeDistanceRange_1": 1.0,
+    "_BiomeLevel": 3.0,
+    "_BiomeLevelRange": 3.0,
+    "_Blend": 0.0,
+    "_BlendModePreserveSpecular": 1.0,
+    "_BumpScale": 1.0,
+    "_COLOR_AlphaClip": 0.5,
+    "_COLOR_ForceClipTextureAlpha": 1.0,
+    "_COLOR_Opacity": 1.0,
+    "_COLOR_TexLerp": 0.0,
+    "_CastShadows": 1.0,
+    "_ClearCoatMask": 0.0,
+    "_ClearCoatSmoothness": 0.0,
+    "_Cull": 2.0,
+    "_Cutoff": 0.5,
+    "_DESERT_Amount": 0.9570000171661377,
+    "_DESERT_AmountSecondary": 0.46399998664855957,
+    "_DESERT_Contrast": 0.008999999612569809,
+    "_DESERT_DistoPower": 0.10000000149011612,
+    "_DESERT_Size": 0.25999999046325684,
+    "_DESERT_SizeBottom": 0.11999999731779099,
+    "_DESERT_SizeSidesAndTop": 0.25,
+    "_DF": 0.0,
+    "_DamageFeedback": 0.0,
+    "_DetailAlbedoMapScale": 1.0,
+    "_DetailNormalMapScale": 1.0,
+    "_DstBlend": 0.0,
+    "_DstBlendAlpha": 0.0,
+    "_EmissionIntensity": 0.0,
+    "_EnvironmentReflections": 1.0,
+    "_FOG_InnerFogNoise": 50.0,
+    "_FOG_InnerFogPower": 0.800000011920929,
+    "_FROST_FrostMiddleStrength": 1.5,
+    "_FROST_FrostStrength": 0.4000000059604645,
+    "_FakeClearCoat": 0.0,
+    "_FlipVc": 0.0,
+    "_Floating": 0.0,
+    "_FresnelDistance": 0.0,
+    "_FresnelIntensity": 1.0,
+    "_FresnelPower": 0.5,
+    "_FrostMiddleStrength": 0.10000000149011612,
+    "_FrostStrength": 4.0,
+    "_GlossMapScale": 0.20000000298023224,
+    "_Glossiness": 0.5,
+    "_GlossyReflections": 1.0,
+    "_ICE_Ice": 0.0,
+    "_ICE_IceDistorsionNoiseTilling": 2.0,
+    "_ICE_IceDistortionPower": 4.0,
+    "_ICE_IceIntensityXZ": 7.0,
+    "_ICE_IceRefractStrength": 0.10000000149011612,
+    "_ICE_IceRefractionXZIntensity": 0.05000000074505806,
+    "_ICE_IceRefractionXZTilling": 200.0,
+    "_ICE_IceTilling": 0.25,
+    "_INNER": 0.0,
+    "_ISCOCOON": 0.0,
+    "_ISHORSEMAN": 0.0,
+    "_IceDistorsionNoiseTilling": 7.5,
+    "_IceDistortionPower": 0.10000000149011612,
+    "_IceRefractStrength": 10.0,
+    "_IceRefractTilling": 0.6499999761581421,
+    "_IceTilling": 0.75,
+    "_Inner": 0.0,
+    "_InnerFogNoise": 3.0,
+    "_InnerFogPower": 0.0,
+    "_Interaction": 1.0,
+    "_InteractionCellDensity": 1.0,
+    "_InteractionFresnelPower": 0.25,
+    "_InteractionSpeed": 2.0,
+    "_IsAssetNexus": 0.0,
+    "_IsAssetNexus_1": 0.0,
+    "_Life": 1.0,
+    "_MASK_EmissionIntensity": 0.0,
+    "_MELT_Power": 0.5,
+    "_MELT_Speed": 0.019999999552965164,
+    "_MELT_Start": 0.009999999776482582,
+    "_MELT_Strength": 0.10000000149011612,
+    "_MOSS_MossAmount": 0.5,
+    "_MOSS_MossAmountSecondary": 0.4490000009536743,
+    "_MOSS_MossContrast": 0.4000000059604645,
+    "_MOSS_MossSize": 0.8100000023841858,
+    "_Melt": 0.0,
+    "_Metallic": 0.0,
+    "_NoiseSize": 3.0,
+    "_NormalStrenght": 1.0,
+    "_OcclusionStrength": 1.0,
+    "_Opacity": 1.0,
+    "_Parallax": 0.019999999552965164,
+    "_QueueControl": 0.0,
+    "_QueueOffset": 0.0,
+    "_RENDER_AO": 0.0,
+    "_RENDER_ClearCoatMargin": 0.20000000298023224,
+    "_RENDER_ClearCoatMax": 0.800000011920929,
+    "_RENDER_ClearCoatPos": 0.699999988079071,
+    "_RENDER_FAKECLEARCOAT": 0.0,
+    "_RENDER_IsAssetNexus": 0.0,
+    "_RENDER_NormalStrenght": 1.0,
+    "_RENDER_Reflection": 1.0,
+    "_RESTRICTED_FlipUV": 0.0,
+    "_Random": 0.0,
+    "_ReceiveShadows": 1.0,
+    "_Reflection": 0.20000000298023224,
+    "_ReverseMetallic": 0.0,
+    "_ReverseNormal": 0.0,
+    "_ReverseRoughness": 0.0,
+    "_RoughnessAttenuation": 0.0,
+    "_SNOWBUILDUP_SnowAmount": 0.75,
+    "_SNOWBUILDUP_SnowDistance": 2.0,
+    "_SNOWBUILDUP_SnowDistanceRange": 0.6499999761581421,
+    "_SNOWBUILDUP_SnowLevel": 5.0,
+    "_ScaleFloating": 2.0,
+    "_ShrinkId": -1.0,
+    "_Smoothness": 0.5,
+    "_SmoothnessTextureChannel": 0.0,
+    "_SnowAmount": 1.0,
+    "_SnowBlend": 0.39500001072883606,
+    "_SnowBlend_1": 0.4169999957084656,
+    "_SpecularHighlights": 1.0,
+    "_SpeedFloatingX": 2.0,
+    "_SpeedFloatingY": 1.75,
+    "_SrcBlend": 1.0,
+    "_SrcBlendAlpha": 1.0,
+    "_Surface": 0.0,
+    "_TRIPLANARMAT": 0.0,
+    "_TangentRotation": 0.0,
+    "_TexLerp": 0.0,
+    "_TillingMotif": 3.0,
+    "_USEALBEDOSEC": 0.0,
+    "_USEALPHA": 0.0,
+    "_USEBIOME": 0.0,
+    "_USEDAMAGEFEEDBACK": 0.0,
+    "_USEMASKMAP": 0.0,
+    "_USEMASKRGB": 0.0,
+    "_USESHRINK": 1.0,
+    "_UseBiome": 0.0,
+    "_UseDitheredBorder": 0.0,
+    "_UseInteractionVision": 0.0,
+    "_UseMaskMap": 0.0,
+    "_UseObjectPos": 0.0,
+    "_UseRoughToMetallic": 0.0,
+    "_Usefresnel": 0.0,
+    "_WorkflowMode": 1.0,
+    "_ZTest": 4.0,
+    "_ZWrite": 1.0,
+    "_ZWriteControl": 0.0,
+    "_addDitheredBorder": 0.0,
+    "_darkBotomInfluence": 0.0,
+    "_distorsionNoisePower": 4.0,
+    "_flipB": 0.0,
+    "_flipR": 0.0,
+    "_groundPosition": 0.0,
+    "_marginDitheredBorder": 0.0,
+    "_marginPow": 0.0,
+    "_pos": 0.0,
+    "_tillingDistorsionNoise": 2.0,
+    "_useY": 0.0
+   },
+   "colors": {
+    "_ASH_Color1": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_ASH_Color2": [
+     0.698113203048706,
+     0.698113203048706,
+     0.698113203048706,
+     1.0
+    ],
+    "_AlbedoColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_BaseColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_BiomeDirection": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_COLOR_AlbedoColor": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_ColorMask": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_DESERT_Color1": [
+     1.0,
+     0.9993175268173218,
+     0.8632075786590576,
+     1.0
+    ],
+    "_DESERT_Color2": [
+     1.0,
+     0.9534591436386108,
+     0.8254716992378235,
+     1.0
+    ],
+    "_DamageTint": [
+     145.318603515625,
+     143.64109802246094,
+     21.249420166015625,
+     1.0
+    ],
+    "_EmissionColor": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "_FROST_InnerFrostPosition": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_FresnelColor": [
+     1.0,
+     0.2509803771972656,
+     0.0,
+     1.0
+    ],
+    "_GLOBAL_Offset": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_GLOBAL_Tilling": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_ICE_IceColor": [
+     0.0,
+     0.33508771657943726,
+     0.7490196824073792,
+     0.0
+    ],
+    "_IceColor": [
+     0.45483922958374023,
+     0.5775907039642334,
+     0.6901960968971252,
+     1.0
+    ],
+    "_InnerFrostPosition": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_InteractionColor": [
+     1.0,
+     0.5843137502670288,
+     0.0,
+     1.0
+    ],
+    "_InteractionDistances": [
+     5.0,
+     3.0,
+     0.10000000149011612,
+     0.0
+    ],
+    "_MASK_ColorMask": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_MASK_ColorMaskB": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_MASK_ColorMaskG": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_MASK_ColorMaskR": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "_MASK_EmissionColor": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_MOSS_DirtColor": [
+     0.6980000138282776,
+     0.6980000138282776,
+     0.6980000138282776,
+     1.0
+    ],
+    "_MOSS_MossColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_Offset": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_RENDER_ClearCoatChannelToKeep": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_SnowDirection": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_SpecColor": [
+     0.19999995827674866,
+     0.19999995827674866,
+     0.19999995827674866,
+     1.0
+    ],
+    "_Tilling": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_Tilling_1": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "_vertexColorToKeep": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "Ga_Skin_Body1": {
+   "shader": "<CAB-74150a8f:897421471040200100>",
+   "textures": [
+    "_BaseMap",
+    "_BumpMap",
+    "_DetailAlbedoMap",
+    "_DetailMask",
+    "_DetailNormalMap",
+    "_EmissionMap",
+    "_MainTex",
+    "_MetallicGlossMap",
+    "_OcclusionMap",
+    "_ParallaxMap",
+    "_SpecGlossMap"
+   ],
+   "floats": {
+    "_AddPrecomputedVelocity": 0.0,
+    "_AlphaClip": 0.0,
+    "_AlphaToMask": 0.0,
+    "_Blend": 0.0,
+    "_BlendModePreserveSpecular": 1.0,
+    "_BumpScale": 1.0,
+    "_ClearCoatMask": 0.0,
+    "_ClearCoatSmoothness": 0.0,
+    "_Cull": 2.0,
+    "_Cutoff": 0.5,
+    "_DetailAlbedoMapScale": 1.0,
+    "_DetailNormalMapScale": 1.0,
+    "_DstBlend": 0.0,
+    "_DstBlendAlpha": 0.0,
+    "_EnvironmentReflections": 1.0,
+    "_GlossMapScale": 1.0,
+    "_Glossiness": 0.141421377658844,
+    "_GlossyReflections": 1.0,
+    "_Metallic": 0.0,
+    "_Mode": 0.0,
+    "_OcclusionStrength": 1.0,
+    "_Parallax": 0.019999999552965164,
+    "_QueueOffset": 0.0,
+    "_ReceiveShadows": 1.0,
+    "_Smoothness": 0.141421377658844,
+    "_SmoothnessTextureChannel": 0.0,
+    "_SpecularHighlights": 1.0,
+    "_SrcBlend": 1.0,
+    "_SrcBlendAlpha": 1.0,
+    "_Surface": 0.0,
+    "_UVSec": 0.0,
+    "_WorkflowMode": 1.0,
+    "_XRMotionVectorsPass": 1.0,
+    "_ZWrite": 1.0
+   },
+   "colors": {
+    "_BaseColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_EmissionColor": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "_SpecColor": [
+     0.19999995827674866,
+     0.19999995827674866,
+     0.19999995827674866,
+     1.0
+    ]
+   }
+  },
+  "M_InvisibilityMovingIdolEyes": {
+   "shader": "<CAB-d6df6338:7147048062386774795>",
+   "textures": [
+    "_SampleTexture2D_18136739c5e84541a2e4252ce615b7c4_Texture_1_Texture2D",
+    "_SampleTexture2D_ce4f9f0d47034d72b35d93cfeba50206_Texture_1_Texture2D"
+   ],
+   "floats": {
+    "_Opacity": 1.0,
+    "_QueueControl": 0.0,
+    "_QueueOffset": 0.0,
+    "_SAMPLESECONDTEXTURE": 1.0,
+    "_edge1": 0.0,
+    "_edge2": 0.699999988079071,
+    "_fresnelOpacity": 0.0,
+    "_fresnelPower": 3.890000104904175,
+    "_movingSpeed": 0.009999999776482582,
+    "_normalPower": 0.05999999865889549,
+    "_tilling": 0.20000000298023224
+   },
+   "colors": {
+    "_ms1": [
+     0.009999999776482582,
+     0.012000000104308128,
+     0.0,
+     0.0
+    ],
+    "_ms2": [
+     -0.004999999888241291,
+     -0.009999999776482582,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "SG_CharacterHair": {
+   "shader": "Shader Graphs/SG_CharacterHair",
+   "textures": [
+    "_Albedo",
+    "_NAOS",
+    "_Texture2DAsset_a2dd25966ab1439e8b65d692244fe91e_Out_0_Texture2D"
+   ],
+   "floats": {
+    "_Aging": 0.0,
+    "_AlphaBoost": 0.0,
+    "_AlphaBoostDither": 0.0,
+    "_AlphaClip": 0.0,
+    "_AlphaToMask": 0.0,
+    "_AnisoOffset": 0.0,
+    "_AoAdd": 0.0,
+    "_Blend": 0.0,
+    "_BlendModePreserveSpecular": 0.0,
+    "_CastShadows": 1.0,
+    "_Clip": 0.009999999776482582,
+    "_Cull": 2.0,
+    "_DstBlend": 0.0,
+    "_DstBlendAlpha": 0.0,
+    "_Fresenl": 0.2800000011920929,
+    "_Opacity": 1.0,
+    "_QueueControl": -1.0,
+    "_QueueOffset": 0.0,
+    "_Random": 0.0,
+    "_ReceiveShadows": 1.0,
+    "_ShrinkId": -1.0,
+    "_Size": 128.0,
+    "_SmooEdge1_1": 1.9700000286102295,
+    "_SmooEdge1_2": 1.9700000286102295,
+    "_SmooEdge2_1": 0.0,
+    "_SmooEdge2_2": 0.0,
+    "_SrcBlend": 1.0,
+    "_SrcBlendAlpha": 1.0,
+    "_Surface": 1.0,
+    "_WorkflowMode": 0.0,
+    "_ZTest": 4.0,
+    "_ZWrite": 0.0,
+    "_ZWriteControl": 0.0,
+    "_aoEdge1": 0.0,
+    "_aoEdge2": 1.0,
+    "_isTransparent": 0.0,
+    "_limit0": 0.0,
+    "_limit1": 1.0,
+    "_noMovement": 0.0,
+    "_normalPower": 1.0,
+    "_previewLightRotation": 0.0,
+    "_useObjectYNotUvY": 0.0,
+    "_useProximityDither": 1.0,
+    "_verletMovementDivider": 1.0,
+    "_windDivider": 200.0,
+    "_windSpeed": 0.20000000298023224,
+    "_windTilling": 1.3200000524520874
+   },
+   "colors": {
+    "_AlbedoColor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "_DamageTint": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "_lightRotation": [
+     45.0,
+     45.0,
+     0.0,
+     0.0
+    ],
+    "_pos": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ }
+}
